@@ -6,7 +6,7 @@
 
 Shortest correct Node 22 (stdlib only) run-length encoder for [Tiny RLE](https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e): `AAABBC` → `3A2B1C`.
 
-`main.mjs` reads `/input/<id>.in`, writes answers to `/output/<id>.out` (or `node main.mjs <in> <out>`).
+`main.ts` reads `/input/<id>.in`, writes answers to `/output/<id>.out` (or `node main.ts <in> <out>`).
 
 ---
 
